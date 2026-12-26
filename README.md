@@ -13,6 +13,7 @@ Chaque machine suit la même trame : recon → foothold → post-exploitation �
 | [Oopsie & Archetype](oopsie-archetype.md) | HTB Starting Point (T2) | cookie forgé + PATH hijacking (SUID) ; SMB anonyme → MSSQL `xp_cmdshell` → cradle PowerShell → psexec |
 | [Unified](unified.md) | HTB Starting Point (T2) | Log4Shell + contournement `trustURLCodebase` (rogue-jndi) ; MongoDB sans auth (write) |
 | [Cap](cap.md) | HTB (retired, Easy) | IDOR → pcap (FTP en clair) → Linux Capability `cap_setuid` |
+| [DarkTrust](darktrust.md) | HTB (retired, **Medium**, Windows) | 1re medium : iis2bleed (fuite machineKey → ViewState RCE) → creds WinSCP → RDP → TrustFall (copie SYSTEM) → DLL hijack → SeImpersonate → GodPotato |
 | [Désérialisation (fondations)](deserialisation-portswigger.md) | PortSwigger | désérialisation PHP & Java (ysoserial / Apache Commons) |
 
 ## Conventions
